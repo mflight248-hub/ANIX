@@ -8,6 +8,8 @@ My OS/kernel 😃😃😃
 
 ANIX is an operating system designed to do nothing (Tadaaaaaaaa). It was developed by Mflight248 in 2026 and has been on this earth for approximately 0 years.
 
+> ANIX CAN DO NOTHING BUT SOON, SOOOOOOOOOON
+
 ## What can you do with Anix?
 
 <ul>
